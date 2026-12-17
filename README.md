@@ -499,3 +499,9 @@ A quick note from Knut Sveidqvist:
 ---
 
 _Mermaid was created by Knut Sveidqvist for easier documentation._
+```mermaid
+flowchart LR
+  A[写代码] --> B[提交 Commit]
+  B --> C[发起 Pull Request]
+  C --> D[Merge 合并]
+```
