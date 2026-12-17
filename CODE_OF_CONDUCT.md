@@ -126,3 +126,29 @@ enforcement ladder](https://github.com/mozilla/diversity).
 For answers to common questions about this code of conduct, see the FAQ at
 https://www.contributor-covenant.org/faq. Translations are available at
 https://www.contributor-covenant.org/translations.
+sequenceDiagram
+participant A
+participant B
+Note over B: 
+(
+s
+k
+B
+,
+p
+k
+B
+)
+←
+K
+e
+y
+G
+e
+n
+(
+1
+λ
+)
+
+A->>B: Message
